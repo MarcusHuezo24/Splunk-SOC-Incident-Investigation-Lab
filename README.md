@@ -6,4 +6,3 @@ Verified that the BOTS v3 dataset is searchable in Splunk Enterprise. The all-ti
 
 ![BOTS v3 sourcetype inventory in Splunk](Evidence/Screenshots/botsv3-sourcetype-inventory.png)
 
-
